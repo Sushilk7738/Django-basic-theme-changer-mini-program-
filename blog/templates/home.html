@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django Theme Changer</title>
+    <style>
+        .dark{
+            background-color: black;
+            color: white;
+            font-family: cursive;
+            text-align: center;
+        }
+
+        .light{
+            background-color: antiquewhite;
+            color: blue;
+            font-family: cursive;
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="{{ theme }}">
+    <h2>Theme Changer</h2>
+    
+    <a href="{% url 'dark_mode' %}">Dark Mode</a>
+    <a href="{% url 'light_mode' %}">Light Mode</a>
+    
+    <h2>Current Theme: {{ theme }}</h2>
+    
+</body>
+</html>
